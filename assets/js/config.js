@@ -7,7 +7,7 @@
    for example: "https://adl-backend.up.railway.app/api/v1"
    ========================================================================== */
 
-const PROD_API_URL = "https://8000-i7dxwiznuxt4u5cov06wz-a569b0d0.us5.manus.computer/api/v1";
+const PROD_API_URL = "https://adl-backend-80a1.onrender.com/api/v1";
 
 const LOCAL_HOSTS = ["localhost", "127.0.0.1", "0.0.0.0"];
 const isLocal = LOCAL_HOSTS.includes(location.hostname) || location.protocol === "file:";
