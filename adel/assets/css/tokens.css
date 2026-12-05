@@ -1,0 +1,101 @@
+/* ==========================================================================
+   ADL — Design tokens
+   Palette and typography derived from the ADL logo and the SRS (§8.4)
+   ========================================================================== */
+
+:root {
+  /* Brand */
+  --c-primary: #174B3A;
+  --c-primary-hover: #123D30;
+  --c-primary-active: #0D3025;
+  --c-primary-soft: #E8F0E9;
+  --c-primary-soft-2: #D5E4D8;
+  --c-primary-ink: #102F24;
+
+  --c-secondary: #C7A66A;
+  --c-secondary-strong: #987744;
+  --c-secondary-soft: #F7F1E5;
+
+  /* Semantic */
+  --c-danger: #c62828;
+  --c-danger-soft: #fdecec;
+  --c-warning: #ed8c00;
+  --c-warning-soft: #fff4e2;
+  --c-success: #2e7d32;
+  --c-success-soft: #e9f5ea;
+  --c-info: #0369a1;
+  --c-info-soft: #e8f2fa;
+
+  /* Surfaces */
+  --c-bg: #F5F6F2;
+  --c-surface: #ffffff;
+  --c-surface-2: #FAFBF8;
+  --c-surface-3: #EEF2ED;
+  --c-border: #E2E8E1;
+  --c-border-strong: #C9D5C9;
+
+  /* Text */
+  --c-text: #20352A;
+  --c-text-soft: #5B6D61;
+  --c-text-muted: #849187;
+  --c-text-invert: #ffffff;
+
+  /* Typography */
+  --font-ar: "IBM Plex Sans Arabic", "Tajawal", "Segoe UI", system-ui, sans-serif;
+  --font-en: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-base: var(--font-ar);
+
+  --fs-xs: 0.75rem;      /* 12 */
+  --fs-sm: 0.8125rem;    /* 13 */
+  --fs-base: 0.875rem;   /* 14 */
+  --fs-md: 1rem;         /* 16 */
+  --fs-lg: 1.125rem;     /* 18 */
+  --fs-xl: 1.375rem;     /* 22 */
+  --fs-2xl: 1.75rem;     /* 28 */
+  --fs-3xl: 2.25rem;     /* 36 */
+  --fs-4xl: 3rem;        /* 48 */
+  --fs-5xl: 3.75rem;     /* 60 */
+
+  --lh-tight: 1.25;
+  --lh-base: 1.6;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+  --sp-8: 40px;
+  --sp-9: 56px;
+  --sp-10: 72px;
+
+  /* Radius */
+  --r-sm: 6px;
+  --r: 10px;
+  --r-md: 13px;
+  --r-lg: 17px;
+  --r-xl: 22px;
+  --r-pill: 999px;
+
+  /* Elevation — very subtle per SRS */
+  --sh-xs: 0 1px 2px rgba(16, 42, 48, 0.05);
+  --sh-sm: 0 1px 3px rgba(16, 42, 48, 0.07), 0 1px 2px rgba(16, 42, 48, 0.04);
+  --sh-md: 0 4px 16px rgba(16, 42, 48, 0.07);
+  --sh-lg: 0 12px 32px rgba(16, 42, 48, 0.12);
+  --sh-focus: 0 0 0 3px rgba(3, 89, 102, 0.22);
+
+  /* Layout */
+  --sidebar-w: 260px;
+  --topbar-h: 64px;
+  --content-max: 1440px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur: 180ms;
+}
+
+html[dir="ltr"] {
+  --font-base: var(--font-en);
+}
